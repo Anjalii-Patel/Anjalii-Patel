@@ -1,128 +1,88 @@
+<div align="center">
 <h1 align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5876,100:4e4376&height=180&section=header&text=Anjali%20Patel&fontSize=42&fontColor=ffffff&animation=fadeIn" />
 </h1>
 
-<p align="center">
-  <b>AI/ML Engineer · Speech & LLM Systems · Applied Research</b>
-</p>
+**AI/ML engineer · speech + LLMs + retrieval · building things that actually work**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Anjalii-Patel&style=flat-square&color=555555"/>
-  <img src="https://img.shields.io/badge/Focus-Speech%20%7C%20LLMs%20%7C%20RAG-4e4376?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Location-Ahmedabad,%20India-2b5876?style=flat-square"/>
-</p>
+[![Email](https://img.shields.io/badge/email-anjalijpatel.45%40gmail.com-7F77DD?style=flat-square&logo=gmail&logoColor=white)](mailto:anjalijpatel.45@gmail.com)
+![Location](https://img.shields.io/badge/Ahmedabad,%20India-555?style=flat-square)
+![Open to](https://img.shields.io/badge/open%20to-research%20collabs-1D9E75?style=flat-square)
 
+</div>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Anjalii-Patel&theme=nord&row=1&column=7&margin-w=15&margin-h=15&no-bg=true&no-frame=true" alt="GitHub Trophies" />
-</p>
-<hr style="border: none; height: 1px; background-color: #e5e7eb; margin: 2rem 0;" />
+---
 
+## What I work on
 
-## 👩‍💻 About Me
+- Cross-modal image registration for autonomous navigation
+- Evaluation-driven, reproducible ML
+- Fine-tuning LLMs (LoRA / PEFT)
+- Speech-to-text systems
+- RAG & retrieval pipelines
 
-I’m an **AI/ML Engineer** working at the intersection of speech systems, large language models, and retrieval-based AI. My work focuses on building machine learning systems with clear evaluation, robustness, and deployment considerations.
+---
 
-I’m particularly interested in:
-- building **reliable, production-ready ML systems**
-- **fine-tuning and optimizing models** (PEFT, LoRA)
-- understanding **failure modes**, not just optimizing metrics
+## Projects
 
-📫 **Email:** anjalijpatel.45@gmail.com  
-📍 **Location:** Ahmedabad, India  
+### 🩺 Medinova — AI medical assistant
+Voice in, answers out. Speech → retrieval → local LLM, with memory that actually persists.
 
-<hr style="border: none; height: 1px; background-color: #e5e7eb; margin: 2rem 0;" />
+`Whisper` `LangGraph` `FAISS` `Ollama` `FastAPI` `Redis`
 
-## 💼 What I Work On
+---
 
-### 🏥 Artem Health Tech Pvt. Ltd.  
+### 🏦 Finance RAG QA
+Ask questions over financial docs. Fine-tuned for the domain; evaluated rigorously.
 
-- Fine-tuned LLMs using **LoRA & PEFT** for healthcare workflows  
-- Built **speech-to-text pipelines** integrated with downstream NLP systems  
-- Applied pruning, distillation, and evaluation-driven optimization  
-- Developed **FastAPI-based ML services** with reproducible experiments  
+`Flan-T5-XL` `ChromaDB` `HuggingFace`
 
-## 🚀 Featured Projects
+---
 
-### 🩺 Medinova — AI-Powered Medical Assistant  
+### 🛰 ISRO RESPOND — Lunar terrain registration `ongoing`
+Matching what a descending spacecraft sees to a reference map of the Moon. No GPS. No margin for error.
 
-- End-to-end system combining **speech, documents, and RAG**
-- Voice input via Whisper ASR
-- PDF/DOCX ingestion with embedding-based retrieval
-- FAISS vector search + Redis conversational memory
-- Local LLM inference using Ollama
-- Modular orchestration via LangGraph
+`Python` `OpenCV` `rasterio` `LOLA / TMC-2`
 
+---
 
+### 🎙 STT fine-tuning — regional languages `ongoing`
+Making speech recognition work for people who don't speak English. Iterated on error analysis, not just loss curves.
 
-### 💬 Domain-Specific RAG QA (Finance)
+`Faster-Whisper` `PyTorch`
 
-- Built retrieval-augmented QA over financial documents  
-- Implemented chunking, embeddings, and vector search  
-- Fine-tuned **Flan-T5-XL** for domain adaptation  
-- Evaluated using **BLEU, ROUGE, similarity metrics**
+---
 
+## Stack
 
+**Languages** — Python · C / C++ · SQL
 
-### 🗣 Speech-to-Text Fine-Tuning (Regional Languages)
+**ML / DL** — PyTorch · TensorFlow · HuggingFace Transformers · LoRA / PEFT
 
-- Fine-tuned pretrained STT models for regional data  
-- Audio preprocessing and segmentation pipelines  
-- Error analysis-driven iteration  
-- Focused on **generalization and reliability**
+**Speech** — Whisper · Faster-Whisper
 
+**LLM & retrieval** — LangChain · LangGraph · FAISS · ChromaDB · RAG
 
-## 🛠️ Tech Stack
+**Infra** — FastAPI · Docker · Redis · Linux · Git
 
-### Languages
-**Python** · **C / C++** · **SQL**
+---
 
+## GitHub activity
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anjalii-Patel&show_icons=true&theme=default&hide_border=true&title_color=534AB7&icon_color=1D9E75&text_color=444441)
 
-### Machine Learning & AI
-- **Deep Learning:** PyTorch, TensorFlow
-- **Large Language Models:** Model Fine-tuning, PEFT (LoRA), Instruction tuning  
-- **Speech Systems:** Whisper, Faster-whisper  
-- **NLP & Retrieval:** Embeddings, Similarity Search, RAG  
-- **Evaluation:** Error analysis, BLEU, ROUGE, Similarity metrics  
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anjalii-Patel&theme=minimal&hide_border=true&color=534AB7&line=1D9E75&point=0F6E56)
 
+---
 
-
-### LLM Orchestration
-- **Frameworks:** LangChain, LangGraph, Hugging Face Transformers
-- **Vector Databases:** FAISS, ChromaDB  
-- **APIs:** FastAPI, REST  
-- **State & Memory:** Redis  
-
-
-
-### Infrastructure & Tooling
-Docker · Git · Linux
-
-
-## 📊 GitHub Activity
-
-<!-- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Anjalii-Patel&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anjalii-Patel&layout=compact&theme=tokyonight" height="160"/>
-</p> -->
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anjalii-Patel&theme=tokyo-night&hide_border=true"/>
-</p>
-
-
-## 🎓 Learning & Training
+## Training
 
 - Machine Learning Specialization — Coursera
-- Multi-Agent Systems (crewAI) — DeepLearning.AI  
-- TensorFlow for AI, ML & DL — Coursera  
+- Multi-Agent Systems (crewAI) — DeepLearning.AI
+- TensorFlow for AI, ML & DL — Coursera
 
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4e4376,100:2b5876&height=120&section=footer"/>
-</p>
-
-<p align="center">
-  <sub>Open to research collaborations and applied ML opportunities.</sub>
-</p>
+<div align="center">
+  <sub>Open to research collaborations and applied ML opportunities · <a href="mailto:anjalijpatel.45@gmail.com">get in touch</a></sub>
+</div>
