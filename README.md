@@ -67,11 +67,11 @@ Making speech recognition work for people who don't speak English. Iterated on e
 
 ---
 
-## GitHub activity
+## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anjalii-Patel&show_icons=true&theme=default&hide_border=true&title_color=534AB7&icon_color=1D9E75&text_color=444441)
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anjalii-Patel&theme=minimal&hide_border=true&color=534AB7&line=1D9E75&point=0F6E56)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anjalii-Patel&theme=tokyo-night&hide_border=true"/>
+</p>
 
 ---
 
