@@ -1,88 +1,75 @@
 <div align="center">
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5876,100:4e4376&height=180&section=header&text=Anjali%20Patel&fontSize=42&fontColor=ffffff&animation=fadeIn" />
-</h1>
 
-**AI/ML engineer · speech + LLMs + retrieval · building things that actually work**
+<img src="header.svg" width="100%"/>
 
-[![Email](https://img.shields.io/badge/email-anjalijpatel.45%40gmail.com-7F77DD?style=flat-square&logo=gmail&logoColor=white)](mailto:anjalijpatel.45@gmail.com)
-![Location](https://img.shields.io/badge/Ahmedabad,%20India-555?style=flat-square)
-![Open to](https://img.shields.io/badge/open%20to-research%20collabs-1D9E75?style=flat-square)
+![Location](https://img.shields.io/badge/Ahmedabad,_India-1c2541?style=flat-square&logo=googlemaps&logoColor=9fb3c8)
+[![Email](https://img.shields.io/badge/anjalijpatel.45@gmail.com-3a506b?style=flat-square&logo=gmail&logoColor=white)](mailto:anjalijpatel.45@gmail.com)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-1c2541?style=flat-square&logo=googlescholar&logoColor=9fb3c8)](https://scholar.google.com/citations?user=64KNuf4AAAAJ&hl=en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1c2541?style=flat-square&logo=linkedin&logoColor=9fb3c8)](https://www.linkedin.com/in/anjalipatel45)
+![Status](https://img.shields.io/badge/open_to-research_collaborations-5bc0be?style=flat-square)
 
 </div>
 
----
+<br>
 
-## What I work on
+## About
 
-- Cross-modal image registration for autonomous navigation
-- Evaluation-driven, reproducible ML
-- Fine-tuning LLMs (LoRA / PEFT)
-- Speech-to-text systems
-- RAG & retrieval pipelines
+Project Associate, School of Technology, Pandit Deendayal Energy University (PDEU). Working on the ISRO RESPOND project (with Space Applications Centre, ISRO Ahmedabad) on cross-modal lunar image registration, alongside speech recognition and retrieval-augmented language models. Focus: reproducible, evaluation-driven machine learning.
 
----
+<br>
 
-## Projects
+## Interests
 
-### 🩺 Medinova — AI medical assistant
-Voice in, answers out. Speech → retrieval → local LLM, with memory that actually persists.
+- Multimodal image registration and computer vision
+- Speech-to-text for regional languages
+- LLM fine-tuning (LoRA / PEFT)
+- Retrieval pipelines (RAG)
+- Reproducible ML evaluation
 
-`Whisper` `LangGraph` `FAISS` `Ollama` `FastAPI` `Redis`
+<br>
 
----
+## Publications
 
-### 🏦 Finance RAG QA
-Ask questions over financial docs. Fine-tuned for the domain; evaluated rigorously.
+**Cross-Modal Registration of Lunar DEM and Optical Imagery: A Benchmark Study of Classical and Learning-Based Methods**
+A. Patel, K. Suresh, K. V. Iyer, Amitabh, S. Satapathy, A. Changela, G. Thakur, R. Vyas
+*IEEE InGARSS 2026*
+<!-- Add DOI / PDF link once available -->
 
-`Flan-T5-XL` `ChromaDB` `HuggingFace`
+<br>
 
----
+## Selected Projects
 
-### 🛰 ISRO RESPOND — Lunar terrain registration `ongoing`
-Matching what a descending spacecraft sees to a reference map of the Moon. No GPS. No margin for error.
+<details>
+<summary><b>Speech-to-text for regional languages</b> · ongoing</summary>
+<br>
+Faster-Whisper and PyTorch fine-tuning, iterated on error analysis.
+</details>
 
-`Python` `OpenCV` `rasterio` `LOLA / TMC-2`
+<details>
+<summary><b>Medinova</b> · voice medical assistant</summary>
+<br>
+Whisper, FAISS retrieval, local LLM via Ollama, LangGraph orchestration, Redis-backed memory, FastAPI.
+</details>
 
----
+<details>
+<summary><b>Finance RAG QA</b> · domain-tuned retrieval</summary>
+<br>
+Fine-tuned Flan-T5-XL with ChromaDB retrieval and rigorous evaluation.
+</details>
 
-### 🎙 STT fine-tuning — regional languages `ongoing`
-Making speech recognition work for people who don't speak English. Iterated on error analysis, not just loss curves.
+<br>
 
-`Faster-Whisper` `PyTorch`
-
----
-
-## Stack
-
-**Languages** — Python · C / C++ · SQL
-
-**ML / DL** — PyTorch · TensorFlow · HuggingFace Transformers · LoRA / PEFT
-
-**Speech** — Whisper · Faster-Whisper
-
-**LLM & retrieval** — LangChain · LangGraph · FAISS · ChromaDB · RAG
-
-**Infra** — FastAPI · Docker · Redis · Linux · Git
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anjalii-Patel&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-## Training
-
-- Machine Learning Specialization — Coursera
-- Multi-Agent Systems (crewAI) — DeepLearning.AI
-- TensorFlow for AI, ML & DL — Coursera
-
----
+## Toolbox
 
 <div align="center">
-  <sub>Open to research collaborations and applied ML opportunities · <a href="mailto:anjalijpatel.45@gmail.com">get in touch</a></sub>
+
+![Python](https://img.shields.io/badge/Python-3a506b?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-3a506b?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-3a506b?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-3a506b?style=for-the-badge&logo=tensorflow&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-3a506b?style=for-the-badge&logo=huggingface&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-3a506b?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-3a506b?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-3a506b?style=for-the-badge&logo=linux&logoColor=white)
+
 </div>
