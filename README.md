@@ -1,75 +1,35 @@
-<div align="center">
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Anjali Patel — applied machine learning researcher and engineer working in computer vision, speech, and language models">
+</p>
 
-<img src="header.svg" width="100%"/>
+<p align="center">
+  <a href="https://portfolio-anjalii-patel.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/anjalipatel45/">LinkedIn</a> ·
+  <a href="https://scholar.google.com/citations?user=64KNuf4AAAAJ&amp;hl=en">Google Scholar</a> ·
+  <a href="mailto:anjalijpatel.45@gmail.com">Email</a>
+</p>
 
-![Location](https://img.shields.io/badge/Ahmedabad,_India-1c2541?style=flat-square&logo=googlemaps&logoColor=9fb3c8)
-[![Email](https://img.shields.io/badge/anjalijpatel.45@gmail.com-3a506b?style=flat-square&logo=gmail&logoColor=white)](mailto:anjalijpatel.45@gmail.com)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-1c2541?style=flat-square&logo=googlescholar&logoColor=9fb3c8)](https://scholar.google.com/citations?user=64KNuf4AAAAJ&hl=en)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1c2541?style=flat-square&logo=linkedin&logoColor=9fb3c8)](https://www.linkedin.com/in/anjalipatel45)
-![Status](https://img.shields.io/badge/open_to-research_collaborations-5bc0be?style=flat-square)
+I’m a **Project Associate-I at Pandit Deendayal Energy University (PDEU)**. On an ISRO RESPOND project with the Space Applications Centre in Ahmedabad, I study how to match lunar optical images with elevation maps. My current work asks whether an optical image can retrieve the correct Chandrayaan-2 terrain patch among its five highest-ranked candidates.
 
-</div>
+Previously, at **Artem Health Tech**, I built streaming speech recognition for healthcare consultations and a pipeline that turned consultation transcripts into nine-field clinical records.
 
-<br>
+## Selected work
 
-## About
+**Computer vision · Sentinel-2 change detection**  
+I compared classical image differencing with an early-fusion U-Net on held-out OSCD scenes. Across three training seeds, the U-Net averaged **0.337 pooled change-class IoU**, compared with **0.200** for change vector analysis.  
+[Repository](https://github.com/Anjalii-Patel/satellite-change-detection) · [Benchmark CSVs](https://github.com/Anjalii-Patel/satellite-change-detection/tree/main/results/metrics)
 
-Project Associate, School of Technology, Pandit Deendayal Energy University (PDEU). Working on the ISRO RESPOND project (with Space Applications Centre, ISRO Ahmedabad) on cross-modal lunar image registration, alongside speech recognition and retrieval-augmented language models. Focus: reproducible, evaluation-driven machine learning.
+**Speech · Speaker diarization and ASR**  
+I tested how voice activity detection affects who gets credited with each spoken turn. On constructed two-speaker cases with a known speaker count and 12 dB signal-to-noise ratio, switching from energy-based VAD to Silero VAD reduced mean diarization error from **55.32% to 1.18%** with the same ECAPA-TDNN embeddings and a 0.25-second scoring collar.  
+[Repository](https://github.com/Anjalii-Patel/speaker-diarization-asr-toolkit) · [Benchmark matrix](https://github.com/Anjalii-Patel/speaker-diarization-asr-toolkit/blob/main/results/benchmark_matrix.json)
 
-<br>
+**Language models · Clinical field extraction with FLAN-T5**  
+I fine-tuned FLAN-T5 to extract structured fields from synthetic consultations. A split audit showed that all **125 distinct test dialogues** also appeared in training under different questions. In a separate FLAN-T5-small compression experiment, dynamic INT8 reduced checkpoint size by **58.9%**, while CPU latency rose from **116 to 194 ms per sample**.  
+[Repository and split audit](https://github.com/Anjalii-Patel/clinical-flan-t5-finetuning-distillation) · [Saved predictions](https://github.com/Anjalii-Patel/clinical-flan-t5-finetuning-distillation/blob/main/results/evaluation_results_sft_50.json)
 
-## Interests
+## Research paper
 
-- Multimodal image registration and computer vision
-- Speech-to-text for regional languages
-- LLM fine-tuning (LoRA / PEFT)
-- Retrieval pipelines (RAG)
-- Reproducible ML evaluation
-
-<br>
-
-## Publications
-
-**Cross-Modal Registration of Lunar DEM and Optical Imagery: A Benchmark Study of Classical and Learning-Based Methods**
-A. Patel, K. Suresh, K. V. Iyer, Amitabh, S. Satapathy, A. Changela, G. Thakur, R. Vyas
-*IEEE InGARSS 2026*
-<!-- Add DOI / PDF link once available -->
-
-<br>
-
-## Selected Projects
-
-<details>
-<summary><b>Speech-to-text for regional languages</b> · ongoing</summary>
-<br>
-Faster-Whisper and PyTorch fine-tuning, iterated on error analysis.
-</details>
-
-<details>
-<summary><b>Medinova</b> · voice medical assistant</summary>
-<br>
-Whisper, FAISS retrieval, local LLM via Ollama, LangGraph orchestration, Redis-backed memory, FastAPI.
-</details>
-
-<details>
-<summary><b>Finance RAG QA</b> · domain-tuned retrieval</summary>
-<br>
-Fine-tuned Flan-T5-XL with ChromaDB retrieval and rigorous evaluation.
-</details>
-
-<br>
-
-## Toolbox
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3a506b?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-3a506b?style=for-the-badge&logo=cplusplus&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-3a506b?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-3a506b?style=for-the-badge&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-3a506b?style=for-the-badge&logo=huggingface&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-3a506b?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-3a506b?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-3a506b?style=for-the-badge&logo=linux&logoColor=white)
-
-</div>
+**Cross-Modal Registration of Lunar DEM and Optical Imagery: A Benchmark Study of Classical and Learning-Based Methods**  
+**A. Patel**, K. Suresh, K. V. Iyer, Amitabh, S. Satapathy, A. Changela, G. Thakur, R. Vyas  
+First author and presenter · IEEE InGARSS 2026 · Hyderabad, Dec 2026  
+[Lunar registration case study](https://portfolio-anjalii-patel.vercel.app/projects/lunar-image-registration)
